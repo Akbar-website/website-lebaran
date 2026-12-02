@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://souvenirlebaran.web.id/</loc>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://souvenirlebaran.web.id/blog</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -166,6 +166,30 @@
     <loc>https://souvenirlebaran.web.id/blog/panduan-corporate-hrd</loc>
     <lastmod>2026-10-23</lastmod>
     <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souvenirlebaran.web.id/blog/merchandise-lebaran-untuk-perusahaan</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://souvenirlebaran.web.id/blog/giftset-lebaran-untuk-klien</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souvenirlebaran.web.id/blog/vendor-merchandise-lebaran-perusahaan</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://souvenirlebaran.web.id/blog/strategi-pengadaan-merchandise-lebaran</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
